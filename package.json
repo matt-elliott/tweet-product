@@ -1,0 +1,36 @@
+{
+  "name": "tweet-product",
+  "version": "0.0.1",
+  "description": "An AI powered social media post generator for products",
+  "main": "./src/app.ts",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "ts-node ./src/app.ts",
+    "build": "tsc",
+    "start": "node ./dist/app.js"
+  },
+  "keywords": [
+    "ai",
+    "ml",
+    "tweet",
+    "generator",
+    "auto",
+    "poster",
+    "post",
+    "bot"
+  ],
+  "author": "Matt Elliott",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/openai": "^1.1.3",
+    "dotenv": "^17.2.3",
+    "langchain": "^1.1.1",
+    "openai": "^6.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
